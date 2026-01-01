@@ -1,0 +1,28 @@
+# --- Core AI & Model ---
+funasr==1.2.9
+modelscope==1.33.0
+sentencepiece==0.2.1
+pyyaml
+
+# --- PyTorch (关键：建议手动安装，见下文说明) ---
+# 这里先注释掉，因为 pip 直接安装 torch 可能会下载 CPU 版或不匹配的版本
+# torch==2.9.1
+# torchaudio==2.9.1
+
+# --- Audio & Processing ---
+numpy==2.2.6
+soundfile==0.13.1
+ffmpeg-python==0.2.0
+librosa==0.11.0
+
+# --- GUI ---
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.2
+PyQt5_sip==12.17.2
+
+# --- Utils ---
+python-docx==1.2.0
+python-dotenv==1.2.1
+
+# --- Build Tool ---
+pyinstaller==6.17.0
